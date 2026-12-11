@@ -24,7 +24,7 @@ Aplikasi Flutter untuk membaca dan menghafal Juz Amma, ayat pilihan, serta doa h
 ## Cara Menjalankan
 
 ```powershell
-cd juz-amma-main
+cd Qiraah
 flutter pub get
 flutter run
 ```
@@ -32,10 +32,10 @@ flutter run
 Untuk membuat APK debug:
 
 ```powershell
-cd juz-amma-main
+cd Qiraah
 flutter build apk --debug
 ```
 
 ## Developer
 
-- **jmyyyr14** (`jmyyyr14@gmail.com`)
+- **jmyyyr14** (``)
