@@ -1,2 +1,0 @@
-D:/juz-amma-main/juz-amma-main/android/app/.cxx/Debug/1u6y394l/x86_64/CMakeFiles/edit_cache.dir
-D:/juz-amma-main/juz-amma-main/android/app/.cxx/Debug/1u6y394l/x86_64/CMakeFiles/rebuild_cache.dir
