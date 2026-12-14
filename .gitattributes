@@ -1,6 +1,9 @@
-windows/** linguist-vendored
-linux/** linguist-vendored
-macos/** linguist-vendored
-android/** linguist-vendored
-ios/** linguist-vendored
-web/** linguist-vendored
+*.cmake linguist-vendored linguist-detectable=false
+**/CMakeLists.txt linguist-vendored linguist-detectable=false
+CMakeLists.txt linguist-vendored linguist-detectable=false
+windows/** linguist-vendored linguist-detectable=false
+linux/** linguist-vendored linguist-detectable=false
+macos/** linguist-vendored linguist-detectable=false
+android/** linguist-vendored linguist-detectable=false
+ios/** linguist-vendored linguist-detectable=false
+web/** linguist-vendored linguist-detectable=false
